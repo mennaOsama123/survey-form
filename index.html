@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Survey Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <form>
+    <h1>Survey Form</h1>
+
+    <div>
+      <label for="name">Name:</label>
+      <input id="name" name="name" type="text" placeholder="Enter your name" required autocomplete="name">
+    </div>
+
+    <div>
+      <label for="age">Age:</label>
+      <input id="age" name="age" type="number" min="1" max="120" required>
+    </div>
+
+    <fieldset class="radio-group">
+      <legend>Favourite type of sport:</legend>
+      <div>
+        <input id="indoor" name="sport-type" type="radio" value="indoor" required>
+        <label for="indoor">Indoor</label>
+      </div>
+      <div>
+        <input id="outdoor" name="sport-type" type="radio" value="outdoor">
+        <label for="outdoor">Outdoor</label>
+      </div>
+      <div>
+        <input id="both" name="sport-type" type="radio" value="both">
+        <label for="both">Both</label>
+      </div>
+    </fieldset>
+
+    <div>
+      <label for="sport-to-watch">Favourite Sport to Watch:</label>  
+      <input id="sport-to-watch" name="watch" type="text" placeholder="e.g., Football" autocomplete="off">
+    </div>
+
+    <div>
+      <label for="sport-to-play">Favourite Sport to Play:</label> 
+      <input id="sport-to-play" name="play" type="text" placeholder="e.g., Basketball" autocomplete="off"> 
+    </div>
+
+    <div>
+      <label for="sports-person">Favourite Sports Person:</label>  
+      <input id="sports-person" name="person" type="text" placeholder="e.g., Ronaldo"> 
+    </div>
+
+    <div>
+      <label for="thoughts">Your thoughts on sports (Optional):</label>
+      <textarea id="thoughts" name="thoughts" cols="50" rows="6" placeholder="Write your opinion here..."></textarea> 
+    </div>
+
+    <div>
+      <input type="submit" value="Submit">
+    </div>   
+  </form>
+</body>
+</html>
+
+
